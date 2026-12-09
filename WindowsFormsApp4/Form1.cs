@@ -108,7 +108,6 @@ namespace WindowsFormsApp4
                 Invoke(OnUpdate);
             }
         }
-
         private async void Form1_Load(object sender, EventArgs e)
         {
             await Start();
@@ -147,7 +146,7 @@ namespace WindowsFormsApp4
         }
         protected override void OnFormClosing(FormClosingEventArgs e)
         {
-            _cts.Cancel(); // аккуратно останавливаем поток
+            _cts.Cancel();
             base.OnFormClosing(e);
         }
 
